@@ -1,20 +1,17 @@
 # TriggerLog 🍽️
 
-**A food and symptom journal built with Node.js, Express, and MongoDB.**
+Feel off after eating but can't figure out why? TriggerLog lets you write down what you ate and how you felt, so over time you can spot the patterns.
 
-🌐 Live website: [triggerlog.onrender.com](https://triggerlog.onrender.com/)
+🌐 **Try it live:** [triggerlog.onrender.com](https://triggerlog.onrender.com/)
 
-TriggerLog lets users record meals, foods, symptoms, and severity in one place. It provides a searchable history for reviewing entries over time.
+## What you can do
 
-## Features
-
-- **Manage entries:** Create, view, edit, and delete food and symptom logs.
-- **Record meal details:** Add multiple foods and quantities to an entry.
-- **Track symptoms:** Record multiple symptoms with severity ratings from 1–10.
-- **Add context:** Include dates, meal times, and optional notes.
-- **Search history:** Find entries using fuzzy search.
-- **Responsive interface:** Bootstrap-based layouts for different screen sizes.
-- **Theme switching:** Choose between light and dark modes.
+- **Log your meals:** add the foods you ate and how much
+- **Track symptoms:** add as many symptoms as you need and rate each one from 1 to 10
+- **Add context:** the date, meal time and any notes
+- **Look back:** search your history to find past entries fast
+- **Edit or delete** any entry
+- **Use it anywhere:** works on phone and desktop, with light and dark mode
 
 ## Tech Stack
 
@@ -62,12 +59,6 @@ npm start
 
 Open **http://localhost:3000** in your browser.
 
-If a development script is defined in `package.json`, you can also run:
-
-```bash
-npm run dev
-```
-
 ### Configuration
 
 | Variable | Purpose |
@@ -75,7 +66,7 @@ npm run dev
 | `MONGODB_URI` | Connection string for the MongoDB database |
 | `PORT` | Server port; use `3000` for local development |
 
-Keep your `.env` file out of Git. A committed `.env.example` should contain placeholder values only.
+Keep your `.env` file out of Git.
 
 ## Using TriggerLog
 
@@ -143,8 +134,10 @@ Check that static files are committed and that template URLs match their paths u
 
 Check that form field names match the nested structure expected by the route handlers and Mongoose schema.
 
-## Author
+## License
 
-**Jonathan Ilori**
+MIT, see [LICENSE](LICENSE).
+
+---
 
 [GitHub](https://github.com/lorris02) • [Portfolio](https://jonathanilori.com/) • [Email](mailto:ilorijonathan947@gmail.com)
