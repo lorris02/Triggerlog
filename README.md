@@ -4,6 +4,8 @@ Feel off after eating but can't figure out why? TriggerLog lets you write down w
 
 🌐 **Try it live:** [triggerlog.onrender.com](https://triggerlog.onrender.com/)
 
+![TriggerLog home page](docs/screenshot.png)
+
 ## What you can do
 
 - **Log your meals:** add the foods you ate and how much
